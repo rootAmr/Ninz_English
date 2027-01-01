@@ -1,0 +1,20 @@
+{
+  "name": "ninz-english-preview",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1 --directory preview",
+    "build": "node scripts/build.mjs preview",
+    "build:public": "node scripts/build.mjs public",
+    "test": "node --test scripts/data.test.mjs",
+    "release": "node scripts/release.mjs",
+    "test:browser": "node scripts/browser.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

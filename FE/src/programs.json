@@ -1,0 +1,252 @@
+{
+  "programs": [
+    {
+      "id": "general-english",
+      "status": "draft",
+      "name": "General English",
+      "description": "Kelas bahasa Inggris privat melalui Zoom dengan jadwal fleksibel.",
+      "kind": "course",
+      "delivery": "Zoom",
+      "schedule": "Jadwal fleksibel"
+    },
+    {
+      "id": "ielts",
+      "status": "draft",
+      "name": "IELTS Preparation",
+      "description": "Persiapkan Listening, Reading, Writing, dan Speaking dalam kelas privat.",
+      "kind": "course",
+      "delivery": "Zoom",
+      "schedule": "Jadwal fleksibel"
+    },
+    {
+      "id": "toefl",
+      "status": "draft",
+      "name": "TOEFL Preparation",
+      "description": "Pelajari Listening, Reading, dan Grammar/Structure bersama tutor.",
+      "kind": "course",
+      "delivery": "Zoom",
+      "schedule": "Jadwal fleksibel"
+    },
+    {
+      "id": "mentoring",
+      "status": "draft",
+      "name": "Scholarship Mentoring",
+      "description": "Pendampingan essay dan dokumen beasiswa melalui Zoom, dengan jadwal sesuai permintaan.",
+      "kind": "mentoring",
+      "delivery": "Zoom",
+      "schedule": "Sesuai permintaan"
+    }
+  ],
+  "packages": [
+    {
+      "id": "general-english-standard",
+      "status": "draft",
+      "programId": "general-english",
+      "name": "Standard",
+      "meetings": 12,
+      "price": 850000,
+      "currency": "IDR"
+    },
+    {
+      "id": "general-english-premium",
+      "status": "draft",
+      "programId": "general-english",
+      "name": "Premium",
+      "meetings": 20,
+      "price": 1500000,
+      "currency": "IDR"
+    },
+    {
+      "id": "general-english-regular",
+      "status": "draft",
+      "programId": "general-english",
+      "name": "Regular",
+      "meetings": 36,
+      "price": 2350000,
+      "currency": "IDR"
+    },
+    {
+      "id": "ielts-standard",
+      "status": "draft",
+      "programId": "ielts",
+      "name": "Standard",
+      "meetings": 12,
+      "price": 1000000,
+      "currency": "IDR"
+    },
+    {
+      "id": "ielts-premium",
+      "status": "draft",
+      "programId": "ielts",
+      "name": "Premium",
+      "meetings": 20,
+      "price": 1600000,
+      "currency": "IDR"
+    },
+    {
+      "id": "ielts-regular",
+      "status": "draft",
+      "programId": "ielts",
+      "name": "Regular",
+      "meetings": 36,
+      "price": 2600000,
+      "currency": "IDR"
+    },
+    {
+      "id": "ielts-intensive",
+      "status": "draft",
+      "programId": "ielts",
+      "name": "Intensive",
+      "meetings": 73,
+      "price": 5500000,
+      "currency": "IDR"
+    },
+    {
+      "id": "toefl-standard",
+      "status": "draft",
+      "programId": "toefl",
+      "name": "Standard",
+      "meetings": 12,
+      "price": 900000,
+      "currency": "IDR"
+    },
+    {
+      "id": "toefl-premium",
+      "status": "draft",
+      "programId": "toefl",
+      "name": "Premium",
+      "meetings": 20,
+      "price": 1500000,
+      "currency": "IDR"
+    },
+    {
+      "id": "toefl-regular",
+      "status": "draft",
+      "programId": "toefl",
+      "name": "Regular",
+      "meetings": 36,
+      "price": 2500000,
+      "currency": "IDR"
+    },
+    {
+      "id": "toefl-intensive",
+      "status": "draft",
+      "programId": "toefl",
+      "name": "Intensive",
+      "meetings": 73,
+      "price": 5400000,
+      "currency": "IDR"
+    }
+  ],
+  "promos": [
+    {
+      "id": "general-english-premium-promo",
+      "status": "draft",
+      "packageId": "general-english-premium",
+      "price": 1350000,
+      "start": null,
+      "end": null,
+      "timeZone": null
+    },
+    {
+      "id": "ielts-premium-promo",
+      "status": "draft",
+      "packageId": "ielts-premium",
+      "price": 1500000,
+      "start": null,
+      "end": null,
+      "timeZone": null
+    },
+    {
+      "id": "toefl-premium-promo",
+      "status": "draft",
+      "packageId": "toefl-premium",
+      "price": 1400000,
+      "start": null,
+      "end": null,
+      "timeZone": null
+    }
+  ],
+  "benefits": [
+    {
+      "id": "mentoring-1",
+      "status": "draft",
+      "programIds": [
+        "mentoring"
+      ],
+      "packageIds": [],
+      "name": "Feedback essay dan dokumen"
+    },
+    {
+      "id": "mentoring-2",
+      "status": "draft",
+      "programIds": [
+        "mentoring"
+      ],
+      "packageIds": [],
+      "name": "Template essay dan materi belajar"
+    },
+    {
+      "id": "mentoring-3",
+      "status": "draft",
+      "programIds": [
+        "mentoring"
+      ],
+      "packageIds": [],
+      "name": "Sesi mentoring 1-on-1"
+    },
+    {
+      "id": "mentoring-4",
+      "status": "draft",
+      "programIds": [
+        "mentoring"
+      ],
+      "packageIds": [],
+      "name": "Scholarship tracker dan planner"
+    }
+  ],
+  "tutors": [
+    {
+      "id": "nina",
+      "status": "draft",
+      "name": "Ms. Nina",
+      "role": "Founder dan IELTS Tutor",
+      "programIds": []
+    },
+    {
+      "id": "farida",
+      "status": "draft",
+      "name": "Ms. Farida",
+      "role": "Scholarship Mentor / Essay Consultant",
+      "programIds": [
+        "mentoring"
+      ]
+    },
+    {
+      "id": "erina",
+      "status": "draft",
+      "name": "Ms. Erina",
+      "role": "English Teacher untuk Kids & Young Learners",
+      "programIds": []
+    }
+  ],
+  "contacts": [
+    {
+      "id": "email",
+      "status": "draft",
+      "label": "ninzenglish@gmail.com",
+      "url": "mailto:ninzenglish@gmail.com",
+      "verified": false
+    },
+    {
+      "id": "instagram",
+      "status": "draft",
+      "label": "Instagram @ninzenglish",
+      "url": "https://www.instagram.com/ninzenglish/",
+      "verified": false
+    }
+  ],
+  "faq": [],
+  "about": [],
+  "profileDetails": []
+}
