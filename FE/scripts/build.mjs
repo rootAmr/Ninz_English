@@ -1,9 +1,13 @@
 import fs from 'node:fs/promises';
 import {build} from 'esbuild';
 import {prepare} from './data.mjs';
-const mode = process.argv[2];
-if (!['preview','public'].includes(mode)) throw Error('Gunakan preview atau public');
-const preview = mode === 'preview';
+const target = process.argv[2];
+if (!['preview','public','vercel'].includes(target)) throw Error('Gunakan preview, public atau vercel');
+const mode = target === 'preview' ? 'preview' : 'public';
+const preview = target === 'preview' || (
+  target === 'vercel' && process.env.VERCEL_ENV === 'preview' &&
+  process.env.ENABLE_DRAFT_PREVIEW === 'true'
+);
 const data = prepare(JSON.parse(await fs.readFile('src/programs.json','utf8')),preview);
 const temp = await fs.mkdtemp('.build-');
 try {
