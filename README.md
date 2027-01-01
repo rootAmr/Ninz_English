@@ -5,11 +5,13 @@
 1. Buka [New Project](https://vercel.com/new) dan impor repo GitHub ini.
 2. Gunakan branch produksi `main`, Root Directory `./` dan Framework Preset **Other**.
 3. Biarkan pengaturan build mengikuti [vercel.json](vercel.json). Vercel menginstal dependensi di `FE`, menjalankan tes, lalu menyajikan isi `FE/public`.
-4. Untuk deployment awal, kosongkan variabel di bawah dan pilih **Deploy**. Saat semua program masih draft, halaman menampilkan “Informasi layanan sedang disiapkan.” Halaman memakai `noindex,nofollow`.
+4. Untuk demo lengkap, biarkan `SITE_ORIGIN` dan `ENABLE_DRAFT_PREVIEW` kosong lalu pilih **Deploy**. Build default Vercel menyertakan katalog draft, termasuk harga, tutor dan kontak. Semua pengunjung yang bisa membuka URL dapat melihat data tersebut.
 
-### Review internal
+### Demo dan persetujuan konten
 
-Untuk melihat seluruh katalog draft, batasi akses deployment Preview ke tim terlebih dahulu. Atur `ENABLE_DRAFT_PREVIEW=true` hanya pada **Preview** dan pastikan System Environment Variables tersedia agar `VERCEL_ENV` bernilai `preview`. Deploy branch selain `main` dan cek label “Preview internal · Konten draft”. Buat deployment baru dari `main` untuk produksi karena hasil build preview berisi draft.
+Periksa label “Pratinjau · Konten draft” dan buka setiap program untuk melihat paketnya. Demo menggunakan `noindex,nofollow`. Untuk membatasi akses ke tim, gunakan Deployment Protection di Vercel.
+
+Untuk menampilkan hanya konten yang disetujui sebelum rilis, setel `ENABLE_DRAFT_PREVIEW=false` dan deploy ulang. Jika semua program masih draft, mode ini menampilkan “Informasi layanan sedang disiapkan.”
 
 ### Rilis katalog
 

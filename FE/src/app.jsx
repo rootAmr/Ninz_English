@@ -891,7 +891,7 @@ function App() {
             <div className="hero-copy">
               {preview && (
                 <div className="hero-badges">
-                  <small className="preview-pill">Preview internal · Konten draft</small>
+                  <small className="preview-pill">Pratinjau · Konten draft</small>
                 </div>
               )}
               <h1>
@@ -1071,7 +1071,7 @@ function App() {
                 <h2>Hubungi Ninz English</h2>
                 <p className="contact-lead">
                   {preview
-                    ? 'Kanal konsultasi dalam review PIC.'
+                    ? 'Kontak masih dalam proses verifikasi.'
                     : 'Pilih kanal resmi berikut untuk bertanya mengenai kelas atau pendampingan.'}
                 </p>
               </div>
